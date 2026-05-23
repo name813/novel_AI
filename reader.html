@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อ่านนิยาย - THE KING ZERO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="reader-page">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">AI นิยาย</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">หน้าแรก</a></li>
+                <li><span class="current-novel">THE KING ZERO</span></li>
+                <li style="margin-left: auto;">
+                    <button class="btn-settings" onclick="toggleSettings()">⚙️</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Reader Settings Panel -->
+    <div id="settingsPanel" class="settings-panel">
+        <div class="settings-content">
+            <h3>การตั้งค่าการอ่าน</h3>
+            
+            <div class="setting-group">
+                <label>ขนาดตัวอักษร</label>
+                <div class="font-size-controls">
+                    <button class="font-btn" onclick="changeFontSize(-2)">A</button>
+                    <button class="font-btn" onclick="changeFontSize(0)">A+</button>
+                    <button class="font-btn" onclick="changeFontSize(2)">A++</button>
+                </div>
+            </div>
+
+            <div class="setting-group">
+                <label>โหมดมืด</label>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="darkMode" onchange="toggleDarkMode()">
+                    <label for="darkMode"></label>
+                </div>
+            </div>
+
+            <div class="setting-group">
+                <label>ความกว้างของเนื้อหา</label>
+                <select onchange="changeWidth(this.value)">
+                    <option value="narrow">แคบ</option>
+                    <option value="normal" selected>ปกติ</option>
+                    <option value="wide">กว้าง</option>
+                </select>
+            </div>
+
+            <button class="btn btn-small" onclick="toggleSettings()">ปิด</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="reader-container">
+        <div class="reader-content">
+            <!-- Left Sidebar -->
+            <div class="chapter-list-sidebar">
+                <h3>สารบัญ</h3>
+                <div class="chapters-scroll">
+                    <div class="chapter-item active" onclick="loadChapter(1)">
+                        <span>บท 1: ชายผู้มาจากความว่างเปล่า</span>
+                    </div>
+                    <div class="chapter-item" onclick="loadChapter(2)">
+                        <span>บท 2: พันธมิตรแห่งตึก 3</span>
+                    </div>
+                    <div class="chapter-item" onclick="loadChapter(3)">
+                        <span>บท 3: แผนซ้อนแผน และสุนัขบ้าชื่อ "ม่อน"</span>
+                    </div>
+                    <div class="chapter-item" onclick="loadChapter(4)">
+                        <span>บท 4: การมาเยือนของ "เพชร" ผู้ไร้พ่าย</span>
+                    </div>
+                    <div class="chapter-item" onclick="loadChapter(5)">
+                        <span>บท 5: กำเนิดแก๊ง "KING ZERO"</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Reader -->
+            <div class="reader-main">
+                <!-- Novel Header -->
+                <div class="novel-header">
+                    <h1>THE KING ZERO: จุดเริ่มต้นจากศูนย์</h1>
+                    <div class="novel-meta-reader">
+                        <span class="genre-tag">แอ็คชั่น</span>
+                        <span class="genre-tag">โรมติก</span>
+                        <span class="genre-tag">เอาชนะชะตา</span>
+                    </div>
+                </div>
+
+                <!-- Chapter Content -->
+                <div id="chapterContent" class="chapter-content">
+                    <!-- Content loads here via JavaScript -->
+                </div>
+
+                <!-- Comments Section -->
+                <div class="comments-section">
+                    <h3>💬 ความเห็น</h3>
+                    <div class="comment-input">
+                        <input type="text" id="commentInput" placeholder="พิมพ์ความเห็นของคุณ..." class="comment-field">
+                        <button class="btn btn-primary" onclick="addComment()" style="padding: 0.6rem 1.2rem; width: auto;">ส่ง</button>
+                    </div>
+                    <div id="commentsList" class="comments-list">
+                        <!-- Comments load here -->
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="chapter-navigation">
+                    <button id="prevBtn" class="btn btn-nav" onclick="prevChapter()">← บทก่อนหน้า</button>
+                    <span id="chapterIndicator" class="chapter-indicator">บท 1 / 5</span>
+                    <button id="nextBtn" class="btn btn-nav" onclick="nextChapter()">บทถัดไป →</button>
+                </div>
+
+                <!-- Reader Info -->
+                <div class="reader-info">
+                    <p>💡 เคล็ดลับ: ใช้ปุ่มลูกศร ⬅️ ➡️ หรือ A/D ในแป้นพิมพ์เพื่อเปลี่ยนบท</p>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="novel-info-sidebar">
+                <div class="novel-cover-reader">
+                    <div class="cover-placeholder king-zero-cover">
+                        <div class="cover-title">THE KING ZERO</div>
+                        <div class="cover-subtitle">ฉบับขยายความเดือด</div>
+                    </div>
+                </div>
+                <div class="sidebar-info">
+                    <h4>ข้อมูลนิยาย</h4>
+                    <div class="info-item">
+                        <span class="label">เขียนโดย:</span>
+                        <span class="value">AI</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">หมวดหมู่:</span>
+                        <span class="value">แอ็คชั่น, โรมติก</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">สถานะ:</span>
+                        <span class="value">กำลังอัพเดต</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">บทที่อัพเดต:</span>
+                        <span class="value">5 บท</span>
+                    </div>
+                    <div class="interaction-stats">
+                        <div class="stat-row">
+                            <span>⭐ <span id="starCount">0</span></span>
+                            <span>💬 <span id="commentCount">0</span></span>
+                            <span>❤️ <span id="likeCount">0</span></span>
+                        </div>
+                    </div>
+                    <div class="rating-section">
+                        <h5>ให้คะแนน</h5>
+                        <div class="rating-stars" id="ratingStars">
+                            <span class="star" onclick="setRating(1)">★</span>
+                            <span class="star" onclick="setRating(2)">★</span>
+                            <span class="star" onclick="setRating(3)">★</span>
+                            <span class="star" onclick="setRating(4)">★</span>
+                            <span class="star" onclick="setRating(5)">★</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-small" style="width: 100%; margin-top: 10px;" onclick="toggleLike()">❤️ ถูกใจ</button>
+                    <button class="btn btn-small" style="width: 100%; margin-top: 8px;" onclick="saveReading()">💾 บันทึก</button>
+                    <div class="copyright-notice">
+                        <p><small>📌 ไม่มีลิขสิทธิ์</small></p>
+                    </div>
+                </div>
+
+                <!-- Other Novels Section -->
+                <div class="sidebar-info" style="margin-top: 20px;">
+                    <h4>📚 เรื่องอื่นๆ</h4>
+                    <div class="other-novels">
+                        <div class="other-novel-item" onclick="loadNovel('the-king-zero')">
+                            <span class="novel-title">THE KING ZERO</span>
+                            <span class="novel-status">อ่านต่อ →</span>
+                        </div>
+                        <div class="other-novel-item coming-soon">
+                            <span class="novel-title">เรื่องถัดไป 1</span>
+                            <span class="novel-status">เร็ว ๆ นี้</span>
+                        </div>
+                        <div class="other-novel-item coming-soon">
+                            <span class="novel-title">เรื่องถัดไป 2</span>
+                            <span class="novel-status">เร็ว ๆ นี้</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer reader-footer">
+        <div class="container">
+            <p>&copy; 2024 AI นิยาย. ไม่มีลิขสิทธิ์ | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="reader.js"></script>
+</body>
+</html>

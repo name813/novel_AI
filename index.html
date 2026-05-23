@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI นิยาย - อ่านนิยายออนไลน์</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">AI นิยาย</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">หน้าแรก</a></li>
+                <li><a href="#new-releases">นิยายใหม่</a></li>
+                <li><a href="#popular">นิยายยอดนิยม</a></li>
+                <li><a href="#categories">หมวดหมู่</a></li>
+                <li><a href="#search" class="search-icon">🔍</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1>ยินดีต้อนรับสู่ AI นิยาย</h1>
+            <p>อ่านนิยายชั้นดีจากนักเขียนหลากหลายสำนักพิมพ์</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="window.location.href='reader.html?novel=king-zero&chapter=1'">
+                    เริ่มอ่านตอนนี้
+                </button>
+                <button class="btn btn-secondary">สำรวจทั้งหมด</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="featured-cover">THE KING ZERO</div>
+        </div>
+    </div>
+
+    <!-- Featured Novel -->
+    <section class="featured-section">
+        <div class="container">
+            <h2>📍 เนื้อหาเด่นในสัปดาห์นี้</h2>
+            <div class="featured-novel">
+                <div class="featured-cover-large">
+                    <div class="cover-placeholder king-zero-cover">
+                        <div class="cover-title">THE KING ZERO</div>
+                        <div class="cover-subtitle">จุดเริ่มต้นจากศูนย์</div>
+                    </div>
+                </div>
+                <div class="featured-info">
+                    <h3>THE KING ZERO: จุดเริ่มต้นจากศูนย์</h3>
+                    <div class="novel-meta">
+                        <span class="badge">แอ็คชั่น</span>
+                        <span class="badge">โรมติก</span>
+                        <span class="badge">เอาชนะชะตา</span>
+                    </div>
+                    <p class="author">เขียนโดย: AI</p>
+                    <p class="description">
+                        ตำนานของพีชายผู้มาจากความว่างเปล่า ที่เข้าเข่าเรียนใหม่แต่กลายเป็นผู้ที่เปลี่ยนแปลงโครงสร้างอำนาจของทั้งโรงเรียน ด้วยฝีมือสู้ที่เหนือชั้นและปัญญาที่ลึกซึ้ง เขาเชื่อมความเป็นเด็กคนต่างคนให้กลายเป็นหนึ่งเดียว เพื่อสร้างราชอาณาจักร KING ZERO!
+                    </p>
+                    <div style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 1rem;">
+                        <small>📌 ไม่มีลิขสิทธิ์</small>
+                    </div>
+                    <div class="novel-stats">
+                        <div class="stat">
+                            <span class="stat-value">5</span>
+                            <span class="stat-label">บทที่อัพเดต</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">⭐ 9.8</span>
+                            <span class="stat-label">ดาวเรต</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">0</span>
+                            <span class="stat-label">ความเห็น</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-large" onclick="window.location.href='reader.html?novel=king-zero&chapter=1'">
+                        เริ่มอ่านเลย
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Releases -->
+    <section id="new-releases" class="section">
+        <div class="container">
+            <h2>📢 นิยายใหม่ล่าสุด</h2>
+            <div class="novel-grid">
+                <div class="novel-card">
+                    <div class="novel-cover">
+                        <div class="cover-placeholder">
+                            <span>นิยาย 1</span>
+                        </div>
+                    </div>
+                    <h4>ศาสตราจารย์เวทมนตร์</h4>
+                    <p class="genre">ศึกษา, ปีศาจ, มหาจักรวาล</p>
+                    <div class="rating">⭐ 9.5 (0 รีวิว)</div>
+                    <button class="btn btn-small">อ่านต่อ</button>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); text-align: center; margin-top: 0.5rem;">เขียนโดย: AI</p>
+                </div>
+
+                <div class="novel-card">
+                    <div class="novel-cover">
+                        <div class="cover-placeholder">
+                            <span>นิยาย 2</span>
+                        </div>
+                    </div>
+                    <h4>จักรพรรดิของโลกมืด</h4>
+                    <p class="genre">แฟนตาซี, การเมือง, ความลับ</p>
+                    <div class="rating">⭐ 9.3 (0 รีวิว)</div>
+                    <button class="btn btn-small">อ่านต่อ</button>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); text-align: center; margin-top: 0.5rem;">เขียนโดย: AI</p>
+                </div>
+
+                <div class="novel-card">
+                    <div class="novel-cover">
+                        <div class="cover-placeholder">
+                            <span>นิยาย 3</span>
+                        </div>
+                    </div>
+                    <h4>นักตามหาสมบัติแห่งจักรวาล</h4>
+                    <p class="genre">ผจญภัย, แฟนตาซี, มิสเตอรี่</p>
+                    <div class="rating">⭐ 9.1 (0 รีวิว)</div>
+                    <button class="btn btn-small">อ่านต่อ</button>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); text-align: center; margin-top: 0.5rem;">เขียนโดย: AI</p>
+                </div>
+
+                <div class="novel-card">
+                    <div class="novel-cover">
+                        <div class="cover-placeholder">
+                            <span>นิยาย 4</span>
+                        </div>
+                    </div>
+                    <h4>ผู้บัญชาการแห่งกองทัพวิญญาณ</h4>
+                    <p class="genre">ศึกสงคราม, การเมือง, โรมติก</p>
+                    <div class="rating">⭐ 8.9 (0 รีวิว)</div>
+                    <button class="btn btn-small">อ่านต่อ</button>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); text-align: center; margin-top: 0.5rem;">เขียนโดย: AI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Novels -->
+    <section id="popular" class="section bg-light">
+        <div class="container">
+            <h2>🔥 นิยายยอดนิยม</h2>
+            <div class="popular-list">
+                <div class="popular-item">
+                    <div class="rank">1</div>
+                    <div class="popular-content">
+                        <h4>THE KING ZERO</h4>
+                        <p>บท 5 ✨ เพิ่งอัพเดต</p>
+                    </div>
+                    <div class="popular-stats">
+                        <span>⭐ 9.8</span>
+                        <span>💬 0</span>
+                    </div>
+                </div>
+
+                <div class="popular-item">
+                    <div class="rank">2</div>
+                    <div class="popular-content">
+                        <h4>ศาสตราจารย์เวทมนตร์</h4>
+                        <p>เร็ว ๆ นี้</p>
+                    </div>
+                    <div class="popular-stats">
+                        <span>⭐ 0</span>
+                        <span>💬 0</span>
+                    </div>
+                </div>
+
+                <div class="popular-item">
+                    <div class="rank">3</div>
+                    <div class="popular-content">
+                        <h4>จักรพรรดิของโลกมืด</h4>
+                        <p>เร็ว ๆ นี้</p>
+                    </div>
+                    <div class="popular-stats">
+                        <span>⭐ 0</span>
+                        <span>💬 0</span>
+                    </div>
+                </div>
+
+                <div class="popular-item">
+                    <div class="rank">4</div>
+                    <div class="popular-content">
+                        <h4>นักตามหาสมบัติแห่งจักรวาล</h4>
+                        <p>เร็ว ๆ นี้</p>
+                    </div>
+                    <div class="popular-stats">
+                        <span>⭐ 0</span>
+                        <span>💬 0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="section">
+        <div class="container">
+            <h2>📚 หมวดหมู่</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">⚔️</div>
+                    <h4>แอ็คชั่น</h4>
+                    <p>89 เรื่อง</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">💕</div>
+                    <h4>โรมติก</h4>
+                    <p>156 เรื่อง</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🌍</div>
+                    <h4>แฟนตาซี</h4>
+                    <p>234 เรื่อง</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🔮</div>
+                    <h4>ปีศาจ/เหนือธรรมชาติ</h4>
+                    <p>124 เรื่อง</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎓</div>
+                    <h4>ศึกษา</h4>
+                    <p>78 เรื่อง</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🏃</div>
+                    <h4>ผจญภัย</h4>
+                    <p>156 เรื่อง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>AI นิยาย</h4>
+                    <p>แพลตฟอร์มอ่านนิยายออนไลน์ที่มีเนื้อหาหลากหลายและอัดแน่นด้วยความสนุก เขียนโดย AI</p>
+                    <p style="margin-top: 0.5rem;"><small>📌 ไม่มีลิขสิทธิ์</small></p>
+                </div>
+                <div class="footer-section">
+                    <h4>ลิงก์</h4>
+                    <ul>
+                        <li><a href="#">เกี่ยวกับเรา</a></li>
+                        <li><a href="#">ติดต่อเรา</a></li>
+                        <li><a href="#">นโยบายความเป็นส่วนตัว</a></li>
+                        <li><a href="#">เงื่อนไขการใช้งาน</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>ติดตาม</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Line</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI นิยาย. ไม่มีลิขสิทธิ์ | All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
